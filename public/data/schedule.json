@@ -3,7 +3,7 @@
   "program": "მაგისტრატურა - პროგრამა ინფორმატიკა",
   "university": "საქართველოს ტექნიკური უნივერსიტეტი",
   "universityEn": "Georgian Technical University",
-  "scrapedAt": "2026-12-17T21:35:51Z",
+  "scrapedAt": "2026-12-24T12:54:59Z",
   "source": {
     "url": "http://leqtori.gtu.ge:9000/public/groups%202026_2027_I_13.html",
     "fileName": "groups 2026_2027_I_13.html",
@@ -529,5 +529,7 @@
       "enrolled": true
     }
   ],
-  "warnings": []
+  "warnings": [
+    "skipped a newer file - groups 2026_2027_I_14.html: group 8676 is not listed in this timetable file - check the code, it must match the site exactly (e.g. '8676' or '8594-1')"
+  ]
 }
